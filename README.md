@@ -10,3 +10,7 @@ This is my first website created using HTML, CSS and JavaScript. It is developed
 ## Student Information
 - Name: Diya
 - Roll Number: 20
+
+- ## Website Publication
+
+This website is published online using GitHub Pages.
